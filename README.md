@@ -12,7 +12,7 @@ DURATION: 12 WEEKS
 
 MENTOR: NEELA SANTOSH
 
-## YOU HAVE TO ENTER DESCRIPTION OF YOUR TASK
+##  DESCRIPTION 
 
 The File Integrity Checker is a Python-based cybersecurity project developed to monitor and detect changes in files by comparing their hash values. In this project, SHA-256 hashing is used to generate a unique fingerprint for a file. If any modification is made to the file, even a small change such as adding a single character, the hash value changes completely. This helps in identifying whether the file has been altered or not.
 
